@@ -54,4 +54,4 @@ jmp  0x6AC229
 
 ## License
 
-MIT。MathType 是 Design Science / Wiris 的专有软件，与本仓库无关。
+MIT
