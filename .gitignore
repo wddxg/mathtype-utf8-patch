@@ -1,0 +1,42 @@
+# Never commit vendor binaries or user-supplied originals
+*.exe
+*.dll
+*.bin
+*.sys
+*.ttf
+*.otf
+*.pfm
+*.afm
+*.msi
+*.cab
+*.zip
+*.7z
+
+# Local build inputs/outputs
+MathType.original.exe
+MathType.patched.exe
+MathType.patched10.exe
+local/
+work/
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Logs and evidence generated locally
+*.log
+hook_log.txt
+dll_loaded.txt
+*.bmp
+*.png
+*.jpg
+*.jpeg
+
+# Screenshots embedded in README
+!screenshots/
+!screenshots/*.png
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
